@@ -17,8 +17,9 @@ spine of the repo:
 - **1936–1940s:** a diocesan inquiry (Fr. José Kehrle, for Bishop Adalberto
   Accioli Sobral) ended in a favorable but **unpublished** opinion; **no
   formal diocesan ruling — negative or positive — has been located** for that
-  period. The 2023 academic study of the case (RBHR/ANPUH) describes informal
-  dismissal and "silencing" instead of a decree.
+  period. The 2023 academic study of the case (RBHR/ANPUH) says the higher
+  clergy neither recognised nor condemned the reports, leaving them in a
+  "limbo", and describes "silencing" instead of a decree.
 - **2 October 2021:** Bishop José Luiz Ferreira Salles of Pesqueira published
   a pastoral letter recognizing the "presumíveis aparições" (presumed
   apparitions) as showing "great probability of supernatural character" and
