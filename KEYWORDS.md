@@ -64,7 +64,7 @@ Cimbres / Pesqueira / Guarda.
 - Carlos André Silva de Moura (author of the 2023 RBHR study; president of the
   historical and archival commission of Irmã Adélia's cause)
 - Pe. Manuel Marques (vigário de Pesqueira in 1936, per UNICAP 2016 and the
-  Salve Maria Imaculada transcription — not pároco de Cimbres; some devotional retellings
+  Salve Maria Imaculada transcription — neither source gives him the parish of Cimbres; some devotional retellings
   call him "padre Marcos" or conflate him with "padre Rafael")
 - Pe. Urbano de Carvalho (rector of the college; sent by the bishop in October
   1936 on the second, adverse examination)
@@ -168,7 +168,8 @@ above and pair itself with a positive control.
   check but the 2016 UNICAP dissertation's, which states it explicitly and
   invites future work on the point. **Not a zero for the press at large:** the
   *Jornal Pequeno* (Recife) reported the events on 2 and 15 September 1936
-  (quoted in Moura & Marroquim 2020, and in the 2021 pastoral letter, ¶7).
+  (quoted in Moura & Marroquim 2020, and in the 2021 pastoral letter: ¶7 for
+  2 September, ¶12 for 15 September).
 - "Rheinstetten", a 1964 monsignor title, and a school or maternity hospital at
   Buíque for Pe. Kehrle: in none of the three sources once cited for them (the
   shrine's page, RBHR 2023, UNICAP 2016; positive control: "Kehrle" found in
