@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/archive-refs.js",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-26",
   "snapshots": {
     "https://anec.org.br/noticias/processo-de-beatificacao-e-canonizacao-de-irma-adelia-avanca-no-vaticano-com-entrega-de-documentos-e-encontro-com-o-papa-francisco/": {
       "refId": "anec-fase-romana-2024",
@@ -13,6 +13,12 @@
       "archiveUrl": "https://web.archive.org/web/20221116192607/https://cdn.diocesedepesqueira.com.br/wp-content/uploads/2021/10/CARTA-PASTORAL-DOM-JOSE-LUIZ.pdf",
       "timestamp": "20221116192607",
       "checkedAt": "2026-08-10"
+    },
+    "https://cidades.ibge.gov.br/brasil/pe/pesqueira/historico": {
+      "refId": "ibge-pesqueira",
+      "archiveUrl": "https://web.archive.org/web/20250125190344/https://cidades.ibge.gov.br/brasil/pe/pesqueira/historico",
+      "timestamp": "20250125190344",
+      "checkedAt": "2026-12-26"
     },
     "https://ecclesiae.com.br/o-diario-do-silencio-ecclesiae": {
       "refId": "lira-diario-do-silencio-2018",
@@ -68,6 +74,18 @@
       "timestamp": "20260810090347",
       "checkedAt": "2026-08-24"
     },
+    "https://revistadelcesla.com/index.php/revistadelcesla/article/view/648": {
+      "refId": "moura-marroquim-2020",
+      "archiveUrl": "https://web.archive.org/web/20260123035816/https://www.revistadelcesla.com/index.php/revistadelcesla/article/view/648",
+      "timestamp": "20260123035816",
+      "checkedAt": "2026-12-26"
+    },
+    "https://revistaplura.emnuvens.com.br/anais/article/view/670": {
+      "refId": "nunes-brandao-2012",
+      "archiveUrl": "https://web.archive.org/web/20261004040047/https://revistaplura.emnuvens.com.br/anais/article/view/670",
+      "timestamp": "20261004040047",
+      "checkedAt": "2026-12-26"
+    },
     "https://salvemariaimaculada.com.br/cimbres-aparicoes-de-nossa-senhora/": {
       "refId": "salvemariaimaculada-cimbres",
       "archiveUrl": "https://web.archive.org/web/20250716222234/https://salvemariaimaculada.com.br/cimbres-aparicoes-de-nossa-senhora/",
@@ -91,6 +109,12 @@
       "archiveUrl": "https://web.archive.org/web/20260824072111/https://santuarionsdasgracas.com.br/maria-da-conceicao-silva/",
       "timestamp": "20260824072111",
       "checkedAt": "2026-08-24"
+    },
+    "https://santuarionsdasgracas.com.br/o-paroco/": {
+      "refId": "santuario-paroco",
+      "archiveUrl": "https://web.archive.org/web/20260824072133/https://santuarionsdasgracas.com.br/o-paroco/",
+      "timestamp": "20260824072133",
+      "checkedAt": "2026-12-26"
     },
     "https://santuarionsdasgracas.com.br/pe-joseph-kehrle/": {
       "refId": "santuario-kehrle",
@@ -139,6 +163,12 @@
       "archiveUrl": "https://web.archive.org/web/20251112142650/https://www.catholic-hierarchy.org/diocese/dpesq.html",
       "timestamp": "20251112142650",
       "checkedAt": "2026-08-10"
+    },
+    "https://www.correiobraziliense.com.br/brasil/2021/10/4955027-igreja-fara-1-pronunciamento-oficial-sobre-irma-adelia-que-pode-virar-santa.html": {
+      "refId": "correiobraziliense-2021",
+      "archiveUrl": "https://web.archive.org/web/20241227140245/https://www.correiobraziliense.com.br/brasil/2021/10/4955027-igreja-fara-1-pronunciamento-oficial-sobre-irma-adelia-que-pode-virar-santa.html",
+      "timestamp": "20241227140245",
+      "checkedAt": "2026-12-26"
     },
     "https://www.corteidh.or.cr/docs/casos/articulos/resumen_346_por.pdf": {
       "refId": "corteidh-xucuru-2018",

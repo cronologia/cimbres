@@ -13,9 +13,9 @@ recorded as **reported events**. The dataset documents who reported what and
 when, and what Church authorities ruled and when, citing the ruling document.
 It never asserts the supernatural claim as fact.
 
-## Current state (2026-08, after the video-mining and widening wave)
+## Current state (2026-12, after the deep-review corrections, #30)
 
-- 31 events, 10 figures, 32 references, plus facts, organizations, a
+- 31 events, 10 figures, 39 references, plus facts, organizations, a
   disambiguation block and an `approvalLadder`.
 - **Scope widened** per core#71: the chronology now runs from the 1676
   Oratorian mission and the colonial Vila de Cimbres, through the erection of
@@ -35,11 +35,11 @@ It never asserts the supernatural claim as fact.
 - Three locales (en / es / pt) built from `data/chronology.json`; the es and pt
   dictionaries are exact-key, hand-authored by the assistant and **not**
   human-reviewed (`_meta.humanReviewed: false`, and the page banner says so).
-  179 translatable strings per locale, zero missing, zero stale.
+  188 translatable strings per locale, zero missing, zero stale.
   `organizations[].founded` was added to `TRANSLATABLE_KEYS` in this wave: it
   renders ("Fundada em …") and was leaving four English clauses on both
   localized pages.
-- Gate green: `validate-data.js`, `build.js`, `node --test` (153).
+- Gate green: `validate-data.js`, `build.js`, `node --test` (229).
 
 ## The central finding
 
@@ -65,7 +65,8 @@ apparitions.
 
 The 2016 UNICAP dissertation adds a checked zero of its own that is worth
 repeating: it found no coverage of the events in the *Jornal do Commercio* or
-the *Diário de Pernambuco* for August–November 1936.
+the *Diário de Pernambuco* for August–November 1936. The *Jornal Pequeno*, also of
+Recife, did report them, on 2 and 15 September 1936.
 
 This is a **thin-sourcing subject**. Much of the accessible literature is
 devotional and recycles itself; several dates rest on a single devotional source
