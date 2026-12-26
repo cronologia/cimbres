@@ -133,6 +133,7 @@
   },
   "events": [
     {
+      "id": "oratorian-mission-is-founded-on-the-serra",
       "year": 1676,
       "date": "1676",
       "dateVerified": false,
@@ -145,6 +146,7 @@
       ]
     },
     {
+      "id": "cimbres-is-raised-to-a-vila",
       "year": 1762,
       "date": "1762-04-03",
       "dateVerified": true,
@@ -158,6 +160,7 @@
       ]
     },
     {
+      "id": "diocese-of-floresta-is-erected",
       "year": 1910,
       "date": "1910-12-05",
       "dateVerified": true,
@@ -169,6 +172,7 @@
       ]
     },
     {
+      "id": "episcopal-see-is-transferred-to-pesqueira",
       "year": 1918,
       "date": "1918-08-02",
       "dateVerified": true,
@@ -181,6 +185,7 @@
       ]
     },
     {
+      "id": "adalberto-accioli-sobral-is-appointed-bishop",
       "year": 1934,
       "date": "1934-01-13",
       "dateVerified": true,
@@ -192,6 +197,7 @@
       ]
     },
     {
+      "id": "first-reported-apparition",
       "year": 1936,
       "date": "1936-08-06",
       "dateVerified": true,
@@ -205,6 +211,7 @@
       ]
     },
     {
+      "id": "diocese-of-pesqueira-opens-an-inquiry",
       "year": 1936,
       "date": "1936-08-15",
       "dateVerified": false,
@@ -219,6 +226,7 @@
       ]
     },
     {
+      "id": "kehrle-examines-the-seers-on-the-mountain",
       "year": 1936,
       "date": "1936-08-20",
       "dateVerified": true,
@@ -232,6 +240,7 @@
       ]
     },
     {
+      "id": "mass-gathering-at-the-site-clergy-divided",
       "year": 1936,
       "date": "1936-08-31",
       "dateVerified": true,
@@ -246,6 +255,7 @@
       ]
     },
     {
+      "id": "vicar-of-pesqueira-and-the-franciscan-question",
       "year": 1936,
       "date": "1936-09-10",
       "dateVerified": true,
@@ -259,6 +269,7 @@
       ]
     },
     {
+      "id": "second-examination-sent-by-the-bishop",
       "year": 1936,
       "date": "1936-10",
       "dateVerified": false,
@@ -271,6 +282,7 @@
       ]
     },
     {
+      "id": "police-destroy-the-enclosure-at-the-spring",
       "year": 1936,
       "date": "1936-10-20",
       "dateVerified": true,
@@ -284,6 +296,7 @@
       ]
     },
     {
+      "id": "last-reported-apparition-at-sitio-guarda",
       "year": 1937,
       "date": "1937-02-26",
       "dateVerified": false,
@@ -298,6 +311,7 @@
       ]
     },
     {
+      "id": "kehrle-consults-germany-and-both-investigators",
       "year": 1937,
       "date": "1937-06",
       "dateVerified": false,
@@ -312,6 +326,7 @@
       "dateNote": "The source contradicts itself on this date. The 2016 UNICAP study says the reply reached Kehrle in June 1937 “no dia do seu natalício”, on his birthday, but the 2023 study gives his birthday as 19 May. The UNICAP study also prints, among answers Kehrle received on 26 December 1937, his question whether he might write to Germany about the apparitions, which would put his letter after the reply. June 1937 is kept here because the study states it, not because it is settled."
     },
     {
+      "id": "maria-da-luz-enters-religious-life",
       "year": 1940,
       "date": "1940-06-12",
       "dateVerified": false,
@@ -328,6 +343,7 @@
       ]
     },
     {
+      "id": "kehrles-favorable-report-is-completed",
       "year": 1941,
       "date": "1941",
       "dateVerified": true,
@@ -342,6 +358,7 @@
       ]
     },
     {
+      "id": "image-of-nossa-senhora-das-gracas-is-enthroned",
       "year": 1942,
       "date": "1942",
       "dateVerified": false,
@@ -353,6 +370,7 @@
       ]
     },
     {
+      "id": "fr-jose-kehrle-dies-at-buique",
       "year": 1978,
       "date": "1978-08-06",
       "dateVerified": true,
@@ -365,6 +383,7 @@
       ]
     },
     {
+      "id": "irma-adelia-breaks-a-forty-nine-year-silence",
       "year": 1985,
       "date": "1985",
       "dateVerified": true,
@@ -380,6 +399,7 @@
       ]
     },
     {
+      "id": "earliest-cure-account",
       "year": 1985,
       "date": "1985-08-31",
       "dateVerified": false,
@@ -394,6 +414,7 @@
       ]
     },
     {
+      "id": "reported-episcopal-statement-at-the-fiftieth",
       "year": 1986,
       "date": "1986",
       "dateVerified": false,
@@ -406,6 +427,7 @@
       ]
     },
     {
+      "id": "site-is-decreed-a-sanctuary",
       "year": 1988,
       "date": "1980–1993",
       "dateVerified": false,
@@ -420,6 +442,7 @@
       ]
     },
     {
+      "id": "maria-da-conceicao-silva-dies-at-arcoverde",
       "year": 1999,
       "date": "1999-01-17",
       "dateVerified": false,
@@ -435,6 +458,7 @@
       ]
     },
     {
+      "id": "xukuru-indigenous-land-which-contains-cimbres",
       "year": 2001,
       "date": "2001-04-30",
       "dateVerified": true,
@@ -448,6 +472,7 @@
       ]
     },
     {
+      "id": "irma-adelia-dies-at-recife",
       "year": 2013,
       "date": "2013-10-13",
       "dateVerified": true,
@@ -461,6 +486,7 @@
       ]
     },
     {
+      "id": "pastoral-letter-on-the-presumed-apparitions",
       "year": 2021,
       "date": "2021-10-02",
       "dateVerified": true,
@@ -477,6 +503,7 @@
       ]
     },
     {
+      "id": "irma-adelias-papers-are-handed-over",
       "year": 2023,
       "date": "2023-07-31",
       "dateVerified": true,
@@ -489,6 +516,7 @@
       ]
     },
     {
+      "id": "nihil-obstat-for-irma-adelias-cause",
       "year": 2024,
       "date": "2024-02-22",
       "dateVerified": true,
@@ -501,6 +529,7 @@
       ]
     },
     {
+      "id": "diocesan-phase-of-irma-adelias-cause-closes",
       "year": 2024,
       "date": "2024-10-13",
       "dateVerified": true,
@@ -513,6 +542,7 @@
       ]
     },
     {
+      "id": "acts-reach-rome-and-the-roman-phase-opens",
       "year": 2024,
       "date": "2024-10-17",
       "dateVerified": true,
@@ -525,6 +555,7 @@
       ]
     },
     {
+      "id": "ninety-years-the-shrine-as-it-now-stands",
       "year": 2026,
       "date": "2026-08-06",
       "dateVerified": true,
@@ -541,6 +572,7 @@
   ],
   "figures": [
     {
+      "id": "irma-adelia-maria-da-luz-teixeira-de-carvalho",
       "name": "Irmã Adélia (Maria da Luz Teixeira de Carvalho)",
       "role": "Reported seer, aged 13 in 1936; entered the Religiosas da Instrução Cristã in 1940 and took the name Irmã Adélia; kept silence about the apparitions for forty-nine years, spoke publicly from 1985, worked in poor communities of Recife; declared Servant of God in 2024",
       "dates": "16 December 1922 – 13 October 2013",
@@ -552,6 +584,7 @@
       ]
     },
     {
+      "id": "maria-da-conceicao-silva",
       "name": "Maria da Conceição Silva",
       "role": "Reported seer, aged 16 in 1936; born at Sanharó and living with the Teixeira de Carvalho family; later returned to her own family, and lived in poverty and died at Arcoverde. The shrine and the 2021 pastoral letter say she went on telling of visions during her life. No beatification cause has been opened for her, and her life after 1936 is the thinnest-documented part of this record",
       "dates": "23 February 1920 – 17 January 1999",
@@ -563,6 +596,7 @@
       ]
     },
     {
+      "id": "fr-jose-kehrle",
       "name": "Fr. José Kehrle",
       "role": "German-born secretary of the Diocese of Pesqueira; conducted the 1936 diocesan inquiry, questioning the seers in German and Latin, and authored the favourable 'Manuscripto' (1941), the principal source on the events. Never published it; moved to Buíque in 1947 and died there on the anniversary of the first reported apparition",
       "dates": "19 May 1891 – 6 August 1978",
@@ -573,6 +607,7 @@
       ]
     },
     {
+      "id": "dom-adalberto-accioli-sobral",
       "name": "Dom Adalberto Accioli Sobral",
       "role": "Bishop of Pesqueira 1934–1947; ordered the inquiry. Devotional literature reports he personally dismissed the case; the academic study records no formal ruling by him either way",
       "dates": "1887–1951",
@@ -584,6 +619,7 @@
       ]
     },
     {
+      "id": "frei-estevao-von-roettger-ofm",
       "name": "Frei Estevão von Roettger, OFM",
       "role": "Franciscan who conducted complementary questioning of the seers; devotional and Catholic-press accounts report his diary attested to the events' authenticity",
       "dates": "1877–1955",
@@ -594,6 +630,7 @@
       ]
     },
     {
+      "id": "dom-jose-luiz-ferreira-salles-cssr",
       "name": "Dom José Luiz Ferreira Salles, CSsR",
       "role": "Bishop of Pesqueira; author of the 2 October 2021 pastoral letter recognizing the 'presumed apparitions' and petitioner for Irmã Adélia's cause",
       "country": "Brazil",
@@ -603,6 +640,7 @@
       ]
     },
     {
+      "id": "ione-maria-cavalcanti-paiva",
       "name": "Ione Maria Cavalcanti Paiva",
       "role": "Teacher and author of 'Aqui o Céu encontra-se com a Terra' (1st ed. 1987/1990; 10th ed. 2024), the book most Cimbres media narrates. Irmã Adélia's secretary from 1985 and the keeper of her papers for four decades, which she donated to the Instituto RIC in 2023. A participant in the devotion, not an independent observer of it — her book is the tradition's account of itself, and this dataset cites it as such",
       "country": "Brazil",
@@ -613,6 +651,7 @@
       ]
     },
     {
+      "id": "ana-ligia-lira",
       "name": "Ana Lígia Lira",
       "role": "Journalist with a master's in regional history; author of 'O Diário do Silêncio' (2018) and 'O Inquisidor de Cimbres' (2021), the latter presented by its author as a full transcription of Kehrle's diary and Maria da Luz's letters. Worked from the documents held by the Damas da Instrução Cristã, in parallel with Dom Rafael Maria Francisco da Silva OSB. Devotional perspective, stated as such",
       "country": "Brazil",
@@ -623,6 +662,7 @@
       ]
     },
     {
+      "id": "carlos-andre-silva-de-moura",
       "name": "Carlos André Silva de Moura",
       "role": "Historian at the Universidade de Pernambuco and lead author of the 2023 study of Kehrle's diary, the strongest academic source in this dataset. He is also president of the historical and archival commission of Irmã Adélia's beatification cause, and delivered the diocesan acts in Rome in October 2024 — recorded here because a reader weighing the study should know its author holds a role in the cause",
       "country": "Brazil",
@@ -632,6 +672,7 @@
       ]
     },
     {
+      "id": "dom-manuel-palmeira-da-rocha",
       "name": "Dom Manuel Palmeira da Rocha",
       "role": "Bishop of Pesqueira from 14 March 1980 to 26 May 1993; the bishop under whom the devotion was permitted again after 1985 and to whom the sanctuary decree is attributed. The date usually given for that decree, 20 October 1998, falls five years after his episcopate ended",
       "dates": "1919–",
@@ -771,6 +812,7 @@
       }
     ]
   },
+  "sourcing": {},
   "references": [
     {
       "id": "rbhr-moura-lopes-2023",
